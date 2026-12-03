@@ -1,58 +1,61 @@
 # Currículo Online — Filipe Silva Santos
 
-Currículo pessoal desenvolvido em HTML5 e CSS3, hospedado via **GitHub Pages**.
+Currículo e portfólio profissional desenvolvido em **HTML5, CSS3 e JavaScript**, com publicação pelo **GitHub Pages**.
 
-🔗 **[Visualizar currículo online](https://filipesilvasantos.github.io/curriculo)**
+**[Visualizar currículo online](https://filipesilvasantos.github.io/curriculo)**
 
----
+## Perfil profissional
 
-## Sobre o projeto
+Analista Previdenciário no IPREV-DF, com atuação na área de Tecnologia da Informação (CGTI/PRESI). Formação em Análise e Desenvolvimento de Sistemas, pós-graduações em Gestão Pública e Controladoria e Finanças Públicas, além de graduação em Administração de Empresas em andamento (7º semestre).
 
-Página estática que serve como currículo e portfólio pessoal. O layout é responsivo,
-construído com **CSS Grid** puro e ícones [Font Awesome](https://fontawesome.com/v4/).
+Interesses e experiências práticas que conectam infraestrutura de TI, gestão de serviços, administração de sistemas, automação, desenvolvimento de soluções digitais e modernização da gestão pública.
 
-### Seções
+## Conteúdo
 
-- **Sobre Mim** — resumo profissional
-- **Experiência** — histórico de atuação profissional
-- **Educação** — formações acadêmicas e certificações
-- **Projetos** — repositórios e trabalhos práticos
-- **Habilidades** — stack técnica e idiomas
+- **Sobre:** apresentação profissional e áreas de atuação.
+- **Experiência:** atuação no IPREV-DF e atividades relacionadas à infraestrutura e aos serviços de TIC.
+- **Formação:** graduação, pós-graduações e formação complementar.
+- **Certificações:** cursos e certificados profissionais.
+- **Competências:** infraestrutura, redes, sistemas, automação, desenvolvimento e gestão pública.
+- **Projetos:** portfólio e laboratório de infraestrutura.
 
----
+## Tecnologias e ferramentas
 
-## Tecnologias
-
-| Tecnologia | Uso |
+| Área | Tecnologias |
 |---|---|
-| HTML5 | Estrutura e semântica |
-| CSS3 + CSS Grid | Layout responsivo e estilização |
-| Inter (Google Fonts) | Tipografia moderna |
-| Font Awesome 4.7 | Ícones |
-| JavaScript | Animação das barras de skills |
-| GitHub Pages | Hospedagem estática |
+| Infraestrutura | Windows Server, Linux, Active Directory, DNS, DHCP, PowerShell |
+| Redes e virtualização | Redes de computadores, Proxmox VE, Hyper-V, SNMP |
+| Serviços e monitoramento | GLPI, GLPI Agent, Zabbix, ITSM |
+| Dados e BI | PostgreSQL, MySQL, SQL, Power BI |
+| Desenvolvimento | HTML5, CSS3, JavaScript, TypeScript, React, Java, Python |
+| Versionamento | Git e GitHub |
 
----
+## Formação
+
+- Análise e Desenvolvimento de Sistemas — Universidade Católica de Brasília (2018–2021).
+- Pós-graduação em Controladoria e Finanças Públicas — Gran Cursos Online.
+- Pós-graduação em Gestão Pública — Faculdade Focus (2023–2024).
+- Administração de Empresas — graduação em andamento (7º semestre).
+- Formação em Desenvolvimento Full-Stack — Digital Innovation One (em andamento).
 
 ## Como executar localmente
 
-```bash
-# Clone o repositório
-git clone https://github.com/filipesilvasantos/curriculo.git
+Clone o repositório e abra o arquivo `index.html` no navegador:
 
-# Abra o arquivo no navegador
+```bash
+git clone https://github.com/FILIPESILVASANTOS/curriculo.git
 cd curriculo
-open index.html
 ```
 
-Ou use a extensão **Live Server** no VS Code para recarregamento automático.
+Também é possível utilizar a extensão **Live Server** no Visual Studio Code.
+
+## Links
+
+- **Currículo:** https://filipesilvasantos.github.io/curriculo
+- **LinkedIn:** https://www.linkedin.com/in/filipe-silva-santos/
+- **GitHub:** https://github.com/FILIPESILVASANTOS
 
 ---
 
-## Autor
-
-**Filipe Silva Santos**
-Analista Previdenciário · Desenvolvedor Full-Stack em formação
-
-- GitHub: [github.com/filipe1990](https://github.com/filipe1990)
-- E-mail: filipesilvasantos1190@gmail.com
+**Filipe Silva Santos**  
+Brasília — Distrito Federal
